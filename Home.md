@@ -3,7 +3,7 @@ Welcome to the NodeMCU-applications wiki!
 ## Building an IoT Node for less than 15 $
 
 
-![Cover](ftp://www865@ckuehnel.ch/ckskript/Images/IoT%20Node%20Cover.jpg) is now available in the CreateSpace eStore and Amazon. The Kindle edition is online too.
+![Cover](http://www865@ckuehnel.ch/ckskript/Images/IoT%20Node%20Cover.jpg) is now available in the CreateSpace eStore and Amazon. The Kindle edition is online too.
 
 Readers from Austria, Germany and Switzerland can order here.
 
